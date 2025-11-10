@@ -1,0 +1,32 @@
+.box{
+   width:200px;
+   height:200px;
+   border:1px solid black;
+   top:100px;
+}
+.static
+{
+    position:static;
+}
+
+/*
+Since the boxes have position: static, top, bottom, left, and right do nothing.
+
+The boxes stay in the normal flow of the page.
+
+Box 1 will stay on top, Box 2 will stay below—no matter what offsets you try to apply.
+
+If we had used relative or absolute, then top, left, etc., would start affecting their position.
+*/
+
+/*.box has top: 100px, but the class .static makes its position: static.
+
+top only works when the element is relative, absolute, or fixed.
+
+Since it’s static, the element ignores top, and it just stays in the normal flow.
+
+In short:
+top:100px has no effect because position: static is the default behavior.
+
+✅ If you want top:100px to actually move the box down, you should use position: relative instead.
+*/

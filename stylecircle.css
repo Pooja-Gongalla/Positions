@@ -1,0 +1,177 @@
+.container
+{
+    width:500px;
+    height:500px;
+    border:1px solid black;
+    display:grid;
+    position:relative;
+}
+.circle
+{
+    border-radius:50%;
+    width:80px;
+    height:80px;
+    border:1px solid black;
+    position:absolute;
+}
+.one
+{
+   top:0;
+   left:0;
+}
+.two
+{
+    top:0;
+   right:0;
+}
+.three
+{
+   top:50%;
+   left:50%;
+   transform:translate(-50%,-50%);
+}
+/*
+top: 50%; left: 50%; 
+→ moves top-left corner to center
+
+transform: translate(-50%, -50%); 
+→ shifts element by half of its own width/height to center it
+
+
+*/
+.four
+{
+    bottom:0;
+   left:0;
+}
+.five
+{
+    bottom:0;
+     right:0;
+}
+
+/*
+top: 50%; left: 50%;
+
+This moves the element so that its top-left corner is at 50% of the parent’s width and height.
+
+Think of it like this:
+
+Parent container: 500px × 500px
+Circle: 80px × 80px
+
+top:50% → 50% of 500px = 250px from top
+left:50% → 50% of 500px = 250px from left
+
+
+So the top-left corner of the circle is at (250px, 250px).
+
+🔹 Problem now:
+
+The circle’s top-left corner is in the center, but the circle itself extends 80px to the right and 80px down.
+
+That means the circle is not visually centered, it’s shifted down and right.
+*/
+
+
+/*🧩 Step 1: What top: 50%; left: 50%; actually does
+
+When you write:
+
+top: 50%;
+left: 50%;
+
+
+You’re telling the browser:
+
+“Place the top-left corner of this element at the point 50% from the top and 50% from the left of the parent.”
+
+✅ So the top-left corner of the element is now at the center of the parent.
+
+❌ But the element itself is not centered — most of it will appear below and to the right of the center point.
+
+🧩 Step 2: What transform: translate(-50%, -50%); does
+
+This moves the element back by half of its own width and height.
+
+So:
+
+translateX(-50%) moves it left by half of its width
+
+translateY(-50%) moves it up by half of its height
+
+✅ Now, the element’s center perfectly aligns with the parent’s center.
+
+🎯 In simple words:
+Property	What it does
+top: 50%; left: 50%;	Moves element’s top-left corner to the center
+transform: translate(-50%, -50%);	Moves it back so its center sits at that point
+🧠 Visual Example
+
+Imagine a circle 100px wide inside a square container 400px wide.
+
+Without translate:
+
+Top-left of circle is at (200px, 200px)
+→ So circle’s center is at (250px, 250px)
+→ It looks shifted down-right.
+
+
+With translate(-50%, -50%):
+
+Moves circle left 50px and up 50px
+→ Now center aligns exactly at (200px, 200px)
+
+✅ Final Centering Code (Perfect Center)
+.three {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+  */
+
+
+
+  /*🎯 1️⃣ Top Middle
+.child-top {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+📍→ Horizontally centered, touching the top.
+
+🎯 2️⃣ Bottom Middle
+.child-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+📍→ Horizontally centered, touching the bottom.
+
+🎯 3️⃣ Left Middle
+.child-left {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+
+📍→ Vertically centered, touching the left edge.
+
+🎯 4️⃣ Right Middle
+.child-right {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+*/

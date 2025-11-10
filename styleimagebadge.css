@@ -1,0 +1,33 @@
+.container
+{
+    width:400px;
+    height:400px;
+    border:1px solid black;
+    position:relative;
+}
+.imagestyle
+{
+   position:absolute;
+   top:50px;
+   left:50px;
+   width:100px;
+   height:100px;
+   objecit-fit:cover;
+}
+.badge
+{
+     position:absolute;
+     right:50px;
+     top:50px;
+     color:red;
+}
+.button
+{
+    top:300px;
+    position:absolute;
+    left:140px;
+    border:1px solid black;
+   // align-item:center;
+    padding:10px 10px;
+    background-color:red;
+}

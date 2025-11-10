@@ -1,0 +1,78 @@
+.box
+{
+    width:500px;
+    height:500px;
+    border:1px solid black;
+}
+.relativeA
+{
+   top:-20px;
+   left:-30px;
+  position:relative;
+}
+
+
+
+
+/*Your CSS:
+.box {
+    width:500px;
+    height:500px;
+    border:1px solid black;
+}
+
+.relative {
+    top:-20px;
+    left:-30px;
+    position:relative;
+}
+
+
+top: -20px → moves up by 20px
+
+left: -30px → moves left by 30px
+
+position: relative → moves visually but keeps its original space
+
+What happens visually:
+
+Box1
+
+Unaffected, stays in its original position. ✅
+
+Relative Box
+
+Moves up 20px and left 30px visually
+
+But the space it originally occupied in the document remains
+
+Box2
+
+Does not move
+
+It still thinks the “Relative Box” is in its original position, so it stays below where Relative Box originally was
+
+Important Concept:
+
+position: relative only changes the visual position of that element.
+
+Other elements = elements before/after it in the normal flow (Box1 and Box2).
+
+They behave as if the relative element never moved.
+
+Visual Diagram (Text Representation)
+Original positions:
+
+Box1
+[Relative Box]
+Box2
+
+After moving Relative Box (top:-20px; left:-30px):
+
+Box1
+   [Relative Box visually moved up-left]
+Box2 (stays here, under original spot of Relative Box)
+
+
+✅ So only the Relative Box moves visually, Box1 and Box2 are not affected.
+*/

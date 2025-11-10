@@ -1,0 +1,7 @@
+.sticky-box {
+  position: sticky;
+  top: 150px;  /* start sticking from top */
+  background: orange;
+  padding: 10px;
+  font-weight: bold;
+}
